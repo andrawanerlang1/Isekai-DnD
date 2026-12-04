@@ -1,0 +1,43 @@
+{
+  "name": "isekai-dnd",
+  "version": "1.0.0",
+  "description": "A tiny D&D-style isekai adventure. A normal person, one overpowered skill, one Demon Lord.",
+  "main": "src/main.js",
+  "author": "",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable nsis --x64",
+    "dist:mac": "electron-builder --mac",
+    "android:sync": "cap sync android",
+    "android:apk": "cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "build": {
+    "appId": "com.example.isekaidnd",
+    "productName": "Isekai DnD",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  }
+}

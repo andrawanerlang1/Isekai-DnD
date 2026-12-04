@@ -1,0 +1,8 @@
+{
+  "appId": "com.papabear.isekaidnd",
+  "appName": "Isekai DnD",
+  "webDir": "src/renderer",
+  "android": {
+    "backgroundColor": "#14101f"
+  }
+}

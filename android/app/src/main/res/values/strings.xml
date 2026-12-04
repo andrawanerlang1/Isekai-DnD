@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Isekai DnD</string>
+    <string name="title_activity_main">Isekai DnD</string>
+    <string name="package_name">com.papabear.isekaidnd</string>
+    <string name="custom_url_scheme">com.papabear.isekaidnd</string>
+</resources>
