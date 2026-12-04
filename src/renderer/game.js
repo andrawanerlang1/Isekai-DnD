@@ -440,7 +440,7 @@
         </div>
         <button id="start" class="btn ${soul ? '' : 'big'}">${soul ? '🌱 Start a new soul (forget the old one)' : 'Begin your new life'}</button>
         <p class="creator">Created by <b>Andrawan</b> a.k.a <b>PapaBear</b> 🐻</p>
-        <p class="hint">15 chapters · 15 weapons · 60 OP skills · 56 techniques · 34 companions · 63 relics · a 3-form final boss · 4 endings</p>
+        <p class="hint">15 chapters · 15 weapons · 60 OP skills · 56 techniques · 35 companions · 63 relics · a 3-form final boss · 4 endings</p>
       </div>`);
     const $prev = document.getElementById('avPreview');
     const setAv = (av) => { avatar = av; $prev.innerHTML = avatarHtml(av); };
